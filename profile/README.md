@@ -2,7 +2,7 @@
   <img src="./ryvan-banner.png" width="100%" alt="RYVAN Banner">
   <p><strong>Think Beyond. Build What Matters.</strong></p>
 
-  <a href="https://github.com/RYVAN">
+  <a href="https://github.com/RYVAN-TEAM">
     <img src="https://img.shields.io/badge/GitHub-RYVAN-111827?style=for-the-badge&logo=github&logoColor=white" alt="RYVAN on GitHub">
   </a>
   <img src="https://img.shields.io/badge/Team-Independent-1D4ED8?style=for-the-badge" alt="Independent team">
