@@ -1,10 +1,6 @@
 <div align="center">
-
-  <img
-    src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:070B14,45:111C35,100:2457D6&text=RYVAN&fontColor=FFFFFF&fontSize=82&fontAlignY=43&desc=INDEPENDENT%20TECHNOLOGY%20TEAM&descAlignY=65&descSize=15&animation=fadeIn"
-    width="100%"
-    alt="RYVAN — Independent Technology Team"
-  />
+  <img src="./ryvan-banner.png" width="100%" alt="RYVAN Banner">
+</div>
 
   <p>
     <strong>Think Beyond. Build What Matters.</strong>
