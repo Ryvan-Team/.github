@@ -1,18 +1,13 @@
 <div align="center">
   <img src="./ryvan-banner.png" width="100%" alt="RYVAN Banner">
+  <p><strong>Think Beyond. Build What Matters.</strong></p>
+
+  <a href="https://github.com/RYVAN">
+    <img src="https://img.shields.io/badge/GitHub-RYVAN-111827?style=for-the-badge&logo=github&logoColor=white" alt="RYVAN on GitHub">
+  </a>
+  <img src="https://img.shields.io/badge/Team-Independent-1D4ED8?style=for-the-badge" alt="Independent team">
+  <img src="https://img.shields.io/badge/Focus-Technology%20%26%20Development-0F766E?style=for-the-badge" alt="Technology and development">
 </div>
-
-  <p>
-    <strong>Think Beyond. Build What Matters.</strong>
-  </p>
-
-  <p>
-    <a href="https://github.com/RYVAN">
-      <img src="https://img.shields.io/badge/GitHub-RYVAN-111827?style=for-the-badge&logo=github&logoColor=white" alt="RYVAN on GitHub" />
-    </a>
-    <img src="https://img.shields.io/badge/Team-Independent-1D4ED8?style=for-the-badge" alt="Independent team" />
-    <img src="https://img.shields.io/badge/Focus-Technology%20%26%20Development-0F766E?style=for-the-badge" alt="Technology and development" />
-  </p>
 
   <p>
     <a href="#about">About</a> ·
