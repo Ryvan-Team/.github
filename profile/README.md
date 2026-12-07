@@ -66,7 +66,7 @@ RYVAN is built through collaboration. These are the team's GitHub profiles:
 
 | Member | GitHub profile |
 | --- | --- |
-| **OptimCMD** | [@optimcmd](https://github.com/optimcmd) |
+| **ARVAN** | [@optimcmd](https://github.com/optimcmd) |
 | **AmirReza** | [@amirreza1391pytr](https://github.com/amirreza1391pytr) |
 
 ## Collaboration
