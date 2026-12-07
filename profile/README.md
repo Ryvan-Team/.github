@@ -79,7 +79,7 @@ If you find one of our projects interesting, explore its repository, open an iss
 
 <div align="center">
 
-  <a href="https://github.com/RYVAN">
+  <a href="https://github.com/RYVAN-TEAM">
     <img src="https://img.shields.io/badge/Explore%20our%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore RYVAN repositories" />
   </a>
 
